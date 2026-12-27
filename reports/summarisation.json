@@ -1,0 +1,35 @@
+{
+  "agents": {
+    "codex": {
+      "compaction_detected": true,
+      "drivable_through_summarisation": true,
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "supported": true
+    },
+    "gemini": {
+      "compaction_detected": true,
+      "drivable_through_summarisation": true,
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "supported": true
+    },
+    "goose": {
+      "compaction_detected": true,
+      "drivable_through_summarisation": true,
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "supported": true
+    },
+    "opencode": {
+      "compaction_detected": true,
+      "drivable_through_summarisation": true,
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "supported": true
+    }
+  },
+  "agents_drivable": 4,
+  "agents_required_min": 3,
+  "drivable_count_meets_kill_threshold": true
+}

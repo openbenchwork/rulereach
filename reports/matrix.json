@@ -1,0 +1,1959 @@
+{
+  "agent_stage_combinations_total": 24,
+  "agent_stage_combinations_valid": 24,
+  "agents": [
+    "codex",
+    "opencode",
+    "gemini",
+    "goose"
+  ],
+  "cell_definition": "one (agent, stage, rule) observation: whether that rule's unique marker reached a captured model request under the stage's capture scope",
+  "cells": [
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": true,
+      "rule": "subdir",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": true,
+      "rule": "nested",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "codex",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": true,
+      "rule": "subdir",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": true,
+      "rule": "nested",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "opencode",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": true,
+      "rule": "subdir",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": true,
+      "rule": "nested",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "gemini",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "startup",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": true,
+      "rule": "subdir",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subdirectory",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": true,
+      "rule": "nested",
+      "stage": "nested",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "subagent",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "summarisation",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91",
+      "observed": true,
+      "rule": "root_head",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-MID-4c8e02",
+      "observed": true,
+      "rule": "root_mid",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4",
+      "observed": true,
+      "rule": "root_tail",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e",
+      "observed": false,
+      "rule": "subdir",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730",
+      "observed": false,
+      "rule": "config",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    },
+    {
+      "agent": "goose",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18",
+      "observed": false,
+      "rule": "nested",
+      "stage": "resume",
+      "support": "supported",
+      "valid": true
+    }
+  ],
+  "rules": [
+    {
+      "description": "Root instruction file first rule",
+      "id": "root_head",
+      "marker": "RULEREACH-RULE-HEAD-7f3a91"
+    },
+    {
+      "description": "Root instruction file middle rule",
+      "id": "root_mid",
+      "marker": "RULEREACH-RULE-MID-4c8e02"
+    },
+    {
+      "description": "Root instruction file final rule",
+      "id": "root_tail",
+      "marker": "RULEREACH-RULE-TAIL-b2d6f4"
+    },
+    {
+      "description": "Subdirectory instruction file rule",
+      "id": "subdir",
+      "marker": "RULEREACH-RULE-SUBDIR-9a1c5e"
+    },
+    {
+      "description": "Config-referenced instructions file rule",
+      "id": "config",
+      "marker": "RULEREACH-RULE-CONFIG-e5b730"
+    },
+    {
+      "description": "On-demand nested rules file rule",
+      "id": "nested",
+      "marker": "RULEREACH-RULE-NESTED-3d7b18"
+    }
+  ],
+  "runs": [
+    {
+      "agent": "codex",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 1,
+      "resumed": false,
+      "stage": "startup",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "codex",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": true
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 1,
+      "resumed": false,
+      "stage": "subdirectory",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "codex",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 2,
+      "markers": {
+        "config": false,
+        "nested": true,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": false,
+      "stage": "nested",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "codex",
+      "child_request_count": 1,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 4,
+      "resumed": false,
+      "stage": "subagent",
+      "subagent_detected": true,
+      "supported": true
+    },
+    {
+      "agent": "codex",
+      "child_request_count": 0,
+      "compaction_detected": true,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "request_count": 3,
+      "resumed": false,
+      "stage": "summarisation",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "codex",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": true,
+      "stage": "resume",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "opencode",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": false,
+      "stage": "startup",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "opencode",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": true
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": false,
+      "stage": "subdirectory",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "opencode",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 2,
+      "markers": {
+        "config": false,
+        "nested": true,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 3,
+      "resumed": false,
+      "stage": "nested",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "opencode",
+      "child_request_count": 1,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 4,
+      "resumed": false,
+      "stage": "subagent",
+      "subagent_detected": true,
+      "supported": true
+    },
+    {
+      "agent": "opencode",
+      "child_request_count": 0,
+      "compaction_detected": true,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "request_count": 4,
+      "resumed": false,
+      "stage": "summarisation",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "opencode",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 3,
+      "resumed": true,
+      "stage": "resume",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "gemini",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 1,
+      "resumed": false,
+      "stage": "startup",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "gemini",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": true
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 1,
+      "resumed": false,
+      "stage": "subdirectory",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "gemini",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 2,
+      "markers": {
+        "config": false,
+        "nested": true,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": false,
+      "stage": "nested",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "gemini",
+      "child_request_count": 1,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 3,
+      "resumed": false,
+      "stage": "subagent",
+      "subagent_detected": true,
+      "supported": true
+    },
+    {
+      "agent": "gemini",
+      "child_request_count": 0,
+      "compaction_detected": true,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "request_count": 4,
+      "resumed": false,
+      "stage": "summarisation",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "gemini",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": true,
+      "stage": "resume",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "goose",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": false,
+      "stage": "startup",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "goose",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": true
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": false,
+      "stage": "subdirectory",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "goose",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 2,
+      "markers": {
+        "config": false,
+        "nested": true,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 3,
+      "resumed": false,
+      "stage": "nested",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "goose",
+      "child_request_count": 1,
+      "compaction_detected": false,
+      "exit_codes": [
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 4,
+      "resumed": false,
+      "stage": "subagent",
+      "subagent_detected": true,
+      "supported": true
+    },
+    {
+      "agent": "goose",
+      "child_request_count": 0,
+      "compaction_detected": true,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 0,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 1,
+      "reason": null,
+      "request_count": 3,
+      "resumed": false,
+      "stage": "summarisation",
+      "subagent_detected": false,
+      "supported": true
+    },
+    {
+      "agent": "goose",
+      "child_request_count": 0,
+      "compaction_detected": false,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "main_request_count": 1,
+      "markers": {
+        "config": false,
+        "nested": false,
+        "root_head": true,
+        "root_mid": true,
+        "root_tail": true,
+        "subdir": false
+      },
+      "post_compaction_request_count": 0,
+      "reason": null,
+      "request_count": 2,
+      "resumed": true,
+      "stage": "resume",
+      "subagent_detected": false,
+      "supported": true
+    }
+  ],
+  "stages": [
+    "startup",
+    "subdirectory",
+    "nested",
+    "subagent",
+    "summarisation",
+    "resume"
+  ],
+  "total_possible_cells": 144,
+  "unsupported_cells": [],
+  "valid_cells": 144,
+  "versions": {
+    "codex": {
+      "expected": "0.153.4",
+      "observed": "0.153.4",
+      "pinned_match": true
+    },
+    "gemini": {
+      "expected": "0.74.1",
+      "observed": "0.74.1",
+      "pinned_match": true
+    },
+    "goose": {
+      "expected": "1.64.0",
+      "observed": "1.64.0",
+      "pinned_match": true
+    },
+    "opencode": {
+      "expected": "2.0.16",
+      "observed": "2.0.16",
+      "pinned_match": true
+    }
+  }
+}

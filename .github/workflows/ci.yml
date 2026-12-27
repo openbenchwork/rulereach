@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+      - name: Sync dependencies
+        run: uv sync --frozen
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline unit tests
+        run: uv run pytest -q -m "not live"
+      - name: Verify checked-in gate.json freshness
+        run: uv run python experiments/check_gate.py --verify
+      - name: Build package
+        run: uv build
+
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+      - name: Install strace
+        run: sudo apt-get update && sudo apt-get install -y strace
+      - name: Sync dependencies
+        run: uv sync --frozen
+      - name: Install pinned agent CLIs
+        run: bash scripts/install_agents.sh
+      - name: Live tests (all real pinned agents)
+        run: uv run pytest -q
+      - name: Regenerate evidence reports from real runs
+        run: uv run python experiments/run_experiment.py --workdir .runtime/ci-experiment
+      - name: Verify fresh gate decision matches checked-in gate
+        run: |
+          cp reports/gate.json /tmp/gate.checked.json
+          uv run python experiments/check_gate.py
+          uv run python - <<'PY'
+          import json
+          old = json.load(open('/tmp/gate.checked.json'))
+          new = json.load(open('reports/gate.json'))
+          assert old['gate_passed'] == new['gate_passed'], (old['gate_passed'], new['gate_passed'])
+          assert [(c['id'], c['passed']) for c in old['criteria']] == [
+              (c['id'], c['passed']) for c in new['criteria']
+          ]
+          assert [(k['id'], k['triggered']) for k in old['kill_criteria']] == [
+              (k['id'], k['triggered']) for k in new['kill_criteria']
+          ]
+          assert new['gate_passed'] is True
+          print('fresh gate passed and matches checked-in decisions')
+          PY

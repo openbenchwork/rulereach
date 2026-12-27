@@ -1,0 +1,45 @@
+{
+  "both_reproduced": true,
+  "codex_cutoff": {
+    "cutoff_bytes": 32768,
+    "debug_prompt_input_cutoff_bytes": 32768,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "file_bytes": 41062,
+    "issue": "openai/codex#7138",
+    "observed_version": "0.153.4",
+    "pinned_version": "0.153.4",
+    "prefix_32768_present": true,
+    "prefix_32769_present": false,
+    "reproduced": true,
+    "supporting_issue": "Mr-DooSun/fastapi-agent-blueprint#413",
+    "tail_marker_present": false
+  },
+  "codex_reproduced": true,
+  "neither_reproduced": false,
+  "opencode_instructions_omission": {
+    "config_instructions_loaded": false,
+    "control_agents_md_loaded": true,
+    "exit_codes": [
+      0
+    ],
+    "instructions_file": "RULES.md",
+    "instructions_file_exists": true,
+    "issue": "anomalyco/opencode#51341",
+    "markers": {
+      "config": false,
+      "nested": false,
+      "root_head": true,
+      "root_mid": true,
+      "root_tail": true,
+      "subdir": false
+    },
+    "observed_version": "2.0.16",
+    "pinned_version": "2.0.16",
+    "reproduced": true,
+    "request_count": 2
+  },
+  "opencode_reproduced": true
+}

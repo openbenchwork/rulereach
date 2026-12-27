@@ -1,0 +1,9 @@
+{
+  "crosscheck_agree": 20,
+  "duration_seconds": 401.87,
+  "known_both_reproduced": true,
+  "matrix_valid_cells": 144,
+  "non_loopback_connections": 0,
+  "repeat_identical_rate": 1.0,
+  "summarisation_agents_drivable": 4
+}

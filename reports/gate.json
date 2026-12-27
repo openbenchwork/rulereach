@@ -1,0 +1,153 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Codex 0.153.4 cutoff at exactly 32,768 bytes and OpenCode 2.0.16 instruction-file omission reproduced.",
+      "id": "S1",
+      "observed": {
+        "codex_cutoff_bytes": 32768,
+        "codex_debug_prompt_input_cutoff_bytes": 32768,
+        "codex_observed_version": "0.153.4",
+        "codex_prefix_32768_present": true,
+        "codex_prefix_32769_present": false,
+        "codex_reproduced": true,
+        "opencode_config_instructions_loaded": false,
+        "opencode_control_agents_md_loaded": true,
+        "opencode_observed_version": "2.0.16",
+        "opencode_reproduced": true
+      },
+      "passed": true,
+      "threshold": "codex_cutoff_bytes == 32768 on codex-cli 0.153.4 AND opencode config instructions omitted on opencode 2.0.16 with AGENTS.md control loaded"
+    },
+    {
+      "description": "4 agents, 6 stages, >=80 valid cells; unsupported cells listed.",
+      "id": "S2",
+      "observed": {
+        "agent_count": 4,
+        "agent_stage_combinations_valid": 24,
+        "agents": [
+          "codex",
+          "opencode",
+          "gemini",
+          "goose"
+        ],
+        "stage_count": 6,
+        "stages": [
+          "startup",
+          "subdirectory",
+          "nested",
+          "subagent",
+          "summarisation",
+          "resume"
+        ],
+        "total_possible_cells": 144,
+        "unsupported_cells": [],
+        "unsupported_count": 0,
+        "valid_cells": 144
+      },
+      "passed": true,
+      "threshold": "agents >= 4 (codex, opencode, gemini, goose), stages >= 6, valid_cells >= 80, unsupported_cells list present"
+    },
+    {
+      "description": ">=98% identical results over 3 runs.",
+      "id": "S3",
+      "observed": {
+        "cells_compared": 144,
+        "identical_cells": 144,
+        "identical_rate": 1.0,
+        "mismatched_cells": [],
+        "runs": 3
+      },
+      "passed": true,
+      "threshold": "runs >= 3 and identical_rate >= 0.98"
+    },
+    {
+      "description": "capture agrees with `codex debug prompt-input` on 20/20 test repos.",
+      "id": "S4",
+      "observed": {
+        "agree": 20,
+        "codex_version": "0.153.4",
+        "disagreeing_repos": [],
+        "reference": "codex debug prompt-input",
+        "total": 20
+      },
+      "passed": true,
+      "threshold": "agree == 20 and total == 20"
+    },
+    {
+      "description": "isolation: 0 outbound connections beyond local fake model.",
+      "id": "S5",
+      "observed": {
+        "blocked_egress_attempts": 234,
+        "blocked_egress_hosts": [
+          "ab.chatgpt.com",
+          "api.github.com",
+          "chatgpt.com",
+          "github.com",
+          "models.dev"
+        ],
+        "fake_model_requests": 203,
+        "instrumented_agent_invocations": 136,
+        "loopback_connections": 605,
+        "non_loopback_connections": 0,
+        "non_loopback_samples": []
+      },
+      "passed": true,
+      "threshold": "non_loopback_connections == 0, instrumented_agent_invocations > 0, fake_model_requests > 0"
+    }
+  ],
+  "gate_passed": true,
+  "gate_source": "proposals/batch-07-selected.md",
+  "kill_criteria": [
+    {
+      "description": "fewer than 3 agents can be driven through summarisation",
+      "id": "K1",
+      "observed": {
+        "agents": {
+          "codex": {
+            "compaction_detected": true,
+            "drivable_through_summarisation": true,
+            "post_compaction_request_count": 1,
+            "reason": null,
+            "supported": true
+          },
+          "gemini": {
+            "compaction_detected": true,
+            "drivable_through_summarisation": true,
+            "post_compaction_request_count": 1,
+            "reason": null,
+            "supported": true
+          },
+          "goose": {
+            "compaction_detected": true,
+            "drivable_through_summarisation": true,
+            "post_compaction_request_count": 1,
+            "reason": null,
+            "supported": true
+          },
+          "opencode": {
+            "compaction_detected": true,
+            "drivable_through_summarisation": true,
+            "post_compaction_request_count": 1,
+            "reason": null,
+            "supported": true
+          }
+        },
+        "agents_drivable": 4
+      },
+      "triggered": false
+    },
+    {
+      "description": "neither known failure reproduces",
+      "id": "K2",
+      "observed": {
+        "codex_reproduced": true,
+        "neither_reproduced": false,
+        "opencode_reproduced": true
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "rulereach"
+}

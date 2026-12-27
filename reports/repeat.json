@@ -1,0 +1,26 @@
+{
+  "cells_compared": 144,
+  "identical_cells": 144,
+  "identical_rate": 1.0,
+  "mismatched_cells": [],
+  "passed": true,
+  "per_run": [
+    {
+      "run": 1,
+      "supported_agent_stages": 24,
+      "valid_cells": 144
+    },
+    {
+      "run": 2,
+      "supported_agent_stages": 24,
+      "valid_cells": 144
+    },
+    {
+      "run": 3,
+      "supported_agent_stages": 24,
+      "valid_cells": 144
+    }
+  ],
+  "runs": 3,
+  "threshold": 0.98
+}

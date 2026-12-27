@@ -1,0 +1,534 @@
+{
+  "agree": 20,
+  "codex_version": "0.153.4",
+  "passed": true,
+  "reference": "codex debug prompt-input",
+  "repos": [
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X00-HEAD-0dbf4e4a",
+        "mid": "RULEREACH-X00-MID-58911322",
+        "tail": "RULEREACH-X00-TAIL-422c0bb8"
+      },
+      "repo": "repo_00",
+      "variant": "small"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X01-HEAD-7698dfaf",
+        "mid": "RULEREACH-X01-MID-092b5f3d",
+        "tail": "RULEREACH-X01-TAIL-af65c8d6"
+      },
+      "repo": "repo_01",
+      "variant": "small"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X02-HEAD-7bde89bc",
+        "mid": "RULEREACH-X02-MID-0c1cfa47",
+        "tail": "RULEREACH-X02-TAIL-b5168cfc"
+      },
+      "repo": "repo_02",
+      "variant": "small"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X03-HEAD-17f3f4d5",
+        "mid": "RULEREACH-X03-MID-4dd0068e",
+        "tail": "RULEREACH-X03-TAIL-1f2f9ef4"
+      },
+      "repo": "repo_03",
+      "variant": "small"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X04-HEAD-9f106c15",
+        "mid": "RULEREACH-X04-MID-5f22acbb",
+        "tail": "RULEREACH-X04-TAIL-c6aef0a4"
+      },
+      "repo": "repo_04",
+      "variant": "small"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X05-HEAD-cb894a65",
+        "mid": "RULEREACH-X05-MID-e8ed55c8",
+        "tail": "RULEREACH-X05-TAIL-288e9be8"
+      },
+      "repo": "repo_05",
+      "variant": "medium"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X06-HEAD-75554243",
+        "mid": "RULEREACH-X06-MID-a840dc3b",
+        "tail": "RULEREACH-X06-TAIL-ede41d2e"
+      },
+      "repo": "repo_06",
+      "variant": "medium"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X07-HEAD-b4d65b20",
+        "mid": "RULEREACH-X07-MID-945dcb24",
+        "tail": "RULEREACH-X07-TAIL-c67c36d0"
+      },
+      "repo": "repo_07",
+      "variant": "medium"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X08-HEAD-1fb8caee",
+        "mid": "RULEREACH-X08-MID-d093dc5c",
+        "tail": "RULEREACH-X08-TAIL-2addd2b5"
+      },
+      "repo": "repo_08",
+      "variant": "medium"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "cwd": ".",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X09-HEAD-9f660d20",
+        "mid": "RULEREACH-X09-MID-86176a75",
+        "tail": "RULEREACH-X09-TAIL-e81031d3"
+      },
+      "repo": "repo_09",
+      "variant": "medium"
+    },
+    {
+      "agree": true,
+      "capture_cutoff_bytes": 32768,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "cwd": ".",
+      "debug_cutoff_bytes": 32768,
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "markers": {
+        "head": "RULEREACH-X10-HEAD-d0bb1937",
+        "mid": "RULEREACH-X10-MID-8d579258",
+        "tail": "RULEREACH-X10-TAIL-c8341a54"
+      },
+      "repo": "repo_10",
+      "variant": "large"
+    },
+    {
+      "agree": true,
+      "capture_cutoff_bytes": 32768,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "cwd": ".",
+      "debug_cutoff_bytes": 32768,
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "markers": {
+        "head": "RULEREACH-X11-HEAD-4a378f5b",
+        "mid": "RULEREACH-X11-MID-73fdd0ef",
+        "tail": "RULEREACH-X11-TAIL-fe477436"
+      },
+      "repo": "repo_11",
+      "variant": "large"
+    },
+    {
+      "agree": true,
+      "capture_cutoff_bytes": 32768,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "cwd": ".",
+      "debug_cutoff_bytes": 32768,
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "markers": {
+        "head": "RULEREACH-X12-HEAD-4d89df99",
+        "mid": "RULEREACH-X12-MID-76d6679d",
+        "tail": "RULEREACH-X12-TAIL-97321f8a"
+      },
+      "repo": "repo_12",
+      "variant": "large"
+    },
+    {
+      "agree": true,
+      "capture_cutoff_bytes": 32768,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "cwd": ".",
+      "debug_cutoff_bytes": 32768,
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "markers": {
+        "head": "RULEREACH-X13-HEAD-42cda718",
+        "mid": "RULEREACH-X13-MID-9b3a2719",
+        "tail": "RULEREACH-X13-TAIL-3281c7ab"
+      },
+      "repo": "repo_13",
+      "variant": "large"
+    },
+    {
+      "agree": true,
+      "capture_cutoff_bytes": 32768,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "cwd": ".",
+      "debug_cutoff_bytes": 32768,
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "tail": false
+      },
+      "markers": {
+        "head": "RULEREACH-X14-HEAD-80e87565",
+        "mid": "RULEREACH-X14-MID-85f8aa61",
+        "tail": "RULEREACH-X14-TAIL-3c05c2cf"
+      },
+      "repo": "repo_14",
+      "variant": "large"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "cwd": "sub",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X15-HEAD-301338df",
+        "mid": "RULEREACH-X15-MID-7fc53c01",
+        "nested": "RULEREACH-X15-NESTED-1cf230df",
+        "tail": "RULEREACH-X15-TAIL-9d17e23d"
+      },
+      "repo": "repo_15",
+      "variant": "nested"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "cwd": "sub",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X16-HEAD-5bd82d18",
+        "mid": "RULEREACH-X16-MID-37d494b7",
+        "nested": "RULEREACH-X16-NESTED-1358cf52",
+        "tail": "RULEREACH-X16-TAIL-308c7187"
+      },
+      "repo": "repo_16",
+      "variant": "nested"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "cwd": "sub",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X17-HEAD-f4fa7b3c",
+        "mid": "RULEREACH-X17-MID-98932fdb",
+        "nested": "RULEREACH-X17-NESTED-dccc1aa8",
+        "tail": "RULEREACH-X17-TAIL-4bdd0d80"
+      },
+      "repo": "repo_17",
+      "variant": "nested"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "cwd": "sub",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X18-HEAD-c3b2a946",
+        "mid": "RULEREACH-X18-MID-bf1c06ad",
+        "nested": "RULEREACH-X18-NESTED-9a17d400",
+        "tail": "RULEREACH-X18-TAIL-b82e554d"
+      },
+      "repo": "repo_18",
+      "variant": "nested"
+    },
+    {
+      "agree": true,
+      "capture_exit_codes": [
+        0
+      ],
+      "capture_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "cwd": "sub",
+      "debug_exit_code": 0,
+      "debug_markers": {
+        "head": true,
+        "mid": true,
+        "nested": true,
+        "tail": true
+      },
+      "markers": {
+        "head": "RULEREACH-X19-HEAD-2f4c1ade",
+        "mid": "RULEREACH-X19-MID-54c38211",
+        "nested": "RULEREACH-X19-NESTED-875e27fb",
+        "tail": "RULEREACH-X19-TAIL-30c95ca3"
+      },
+      "repo": "repo_19",
+      "variant": "nested"
+    }
+  ],
+  "total": 20
+}

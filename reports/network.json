@@ -1,0 +1,17 @@
+{
+  "blocked_egress_attempts": 234,
+  "blocked_egress_hosts": [
+    "ab.chatgpt.com",
+    "api.github.com",
+    "chatgpt.com",
+    "github.com",
+    "models.dev"
+  ],
+  "fake_model_requests": 203,
+  "instrumented_agent_invocations": 136,
+  "isolation_passed": true,
+  "loopback_connections": 605,
+  "non_loopback_connections": 0,
+  "non_loopback_samples": [],
+  "strace_available": true
+}
